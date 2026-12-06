@@ -19,8 +19,8 @@ except Exception as e:
     st.stop()
 
 st.sidebar.header("Pengaturan Deteksi")
-conf_threshold = st.sidebar.slider("Confidence Threshold", 0.10, 1.00, 0.60, 0.05)
-input_mode = st.sidebar.radio("Sumber Gambar", ["Upload Foto", "Kamera Webcam"])
+conf_threshold = st.sidebar.slider("Confidence Threshold(Presentase di deteksi)", 0.10, 1.00, 0.60, 0.05)
+input_mode = st.sidebar.radio("Sumber Gambar", ["Upload Foto", "Kamera / Webcam"])
 
 uploaded_img = None
 if input_mode == "Upload Foto":
