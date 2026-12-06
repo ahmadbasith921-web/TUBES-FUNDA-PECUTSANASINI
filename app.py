@@ -5,8 +5,8 @@ from PIL import Image
 from ultralytics import YOLO
 from resistor_calc import detect_resistor_bands
 
-st.set_page_config(page_title="Ambatuscan", layout="wide")
-st.title("Ambatuscan — Deteksi warna Resistor")
+st.set_page_config(page_title="PecutSanaSini", layout="wide")
+st.title("PecutSanaSini — Deteksi warna Resistor")
 
 @st.cache_resource
 def load_model():
