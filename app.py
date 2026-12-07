@@ -3,7 +3,7 @@ import numpy as np
 import pandas as pd
 from PIL import Image
 from ultralytics import YOLO
-from resistor_calc import detect_resistor_bands
+from Otakdipakec import detect_resistor_bands
 
 st.set_page_config(page_title="PecutSanaSini", layout="wide")
 st.title("PecutSanaSini — Deteksi warna Resistor")
